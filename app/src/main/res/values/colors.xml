@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bảng màu chủ đạo: xanh pastel và trắng -->
+    <color name="pastel_green_primary">#6B9683</color>
+    <color name="pastel_green_dark">#4D7362</color>
+    <color name="pastel_green_soft">#E5EFEA</color>
+    <color name="pastel_green_border">#CBE0D6</color>
+    <color name="pastel_green_muted">#93B3A4</color>
+
+    <color name="bg_main">#F7FAF8</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="text_primary">#202B26</color>
+    <color name="text_secondary">#596861</color>
+    <color name="text_hint">#84928B</color>
+    <color name="divider_soft">#E4EBE7</color>
+    <color name="heart_active">#C96A63</color>
+    <color name="danger_text">#B54A43</color>
+
+    <!-- Chủ đề màn hình đọc: Sáng -->
+    <color name="reader_light_bg">#FFFFFF</color>
+    <color name="reader_light_surface">#F3F7F5</color>
+    <color name="reader_light_text">#242E2A</color>
+    <color name="reader_light_sub">#617069</color>
+    <color name="reader_light_divider">#E2EAE6</color>
+
+    <!-- Chủ đề màn hình đọc: Tối -->
+    <color name="reader_dark_bg">#181C1A</color>
+    <color name="reader_dark_surface">#222825</color>
+    <color name="reader_dark_text">#E3E8E5</color>
+    <color name="reader_dark_sub">#9EABA4</color>
+    <color name="reader_dark_divider">#2F3733</color>
+
+    <!-- Chủ đề màn hình đọc: Giấy cổ (Sepia) -->
+    <color name="reader_sepia_bg">#F4ECD8</color>
+    <color name="reader_sepia_surface">#EAE0C8</color>
+    <color name="reader_sepia_text">#3E3426</color>
+    <color name="reader_sepia_sub">#6F614D</color>
+    <color name="reader_sepia_divider">#DCD0B6</color>
+
+    <color name="ic_launcher_background">#DCEAE3</color>
+</resources>

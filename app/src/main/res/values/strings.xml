@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mộc tầm</string>
+    <string name="app_name_title">Mộc Tầm</string>
+    <string name="app_tagline">Không gian đọc truyện offline nhẹ nhàng</string>
+
+    <!-- Màn hình thư viện -->
+    <string name="search_hint">Tìm theo tên truyện hoặc tác giả…</string>
+    <string name="tab_all">Tất cả</string>
+    <string name="tab_favorites">Yêu thích</string>
+    <string name="action_import_txt">Thêm TXT</string>
+    <string name="action_about">Giới thiệu</string>
+    <string name="empty_search">Không tìm thấy truyện phù hợp.</string>
+    <string name="empty_favorites">Bạn chưa thêm truyện yêu thích nào.</string>
+    <string name="label_imported">Đã nhập</string>
+    <string name="label_continue_short">Đang đọc</string>
+
+    <!-- Màn hình chi tiết -->
+    <string name="btn_add_favorite">Thêm yêu thích</string>
+    <string name="btn_remove_favorite">Bỏ yêu thích</string>
+    <string name="btn_continue_reading">Tiếp tục đọc</string>
+    <string name="btn_start_reading">Bắt đầu đọc</string>
+    <string name="btn_delete_imported">Xóa truyện đã nhập</string>
+    <string name="chapters_title">Danh sách chương</string>
+    <string name="confirm_delete_title">Xóa truyện?</string>
+    <string name="confirm_delete_msg">Truyện này được nhập từ tệp TXT và sẽ bị xóa khỏi bộ nhớ ứng dụng.</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="action_delete">Xóa</string>
+
+    <!-- Màn hình đọc -->
+    <string name="action_back">Quay lại</string>
+    <string name="action_settings">Tùy chỉnh</string>
+    <string name="btn_prev_chapter">Chương trước</string>
+    <string name="btn_next_chapter">Chương sau</string>
+    <string name="msg_first_chapter">Đây là chương đầu tiên</string>
+    <string name="msg_last_chapter">Đây là chương cuối cùng</string>
+
+    <!-- Tùy chỉnh giao diện đọc -->
+    <string name="settings_title">Tùy chỉnh giao diện đọc</string>
+    <string name="settings_theme">Chế độ nền</string>
+    <string name="theme_light">Sáng</string>
+    <string name="theme_sepia">Giấy cổ</string>
+    <string name="theme_dark">Tối</string>
+    <string name="settings_font_size">Cỡ chữ</string>
+    <string name="size_small">Nhỏ</string>
+    <string name="size_medium">Vừa</string>
+    <string name="size_large">Lớn</string>
+    <string name="size_xlarge">Rất lớn</string>
+    <string name="settings_line_spacing">Khoảng cách dòng</string>
+    <string name="spacing_compact">Gọn</string>
+    <string name="spacing_normal">Vừa</string>
+    <string name="spacing_relaxed">Thoáng</string>
+    <string name="settings_font_family">Kiểu chữ</string>
+    <string name="font_default">Mặc định</string>
+    <string name="font_serif">Serif</string>
+    <string name="font_sans">Sans-serif</string>
+    <string name="action_done">Xong</string>
+
+    <!-- Nhập TXT -->
+    <string name="import_success">Đã thêm truyện: %1$s</string>
+    <string name="import_error_empty">Tệp TXT rỗng hoặc không có nội dung hợp lệ.</string>
+    <string name="import_error_type">Vui lòng chọn tệp văn bản có định dạng .txt.</string>
+    <string name="import_error_read">Không thể đọc tệp đã chọn. Hãy kiểm tra tệp UTF-8 hợp lệ.</string>
+
+    <!-- Giới thiệu tác giả & dự án -->
+    <string name="about_title">Giới thiệu dự án</string>
+    <string name="about_version">Phiên bản 1.0</string>
+    <string name="about_author_label">Tác giả</string>
+    <string name="about_author_value">Nguyễn Thị Như Ý</string>
+    <string name="about_student_id_label">Mã sinh viên</string>
+    <string name="about_student_id_value">K235480106081</string>
+    <string name="about_class_label">Lớp</string>
+    <string name="about_class_value">K59KMT</string>
+    <string name="about_course_label">Học phần</string>
+    <string name="about_course_value">Phát triển ứng dụng trên nền thiết bị di động</string>
+    <string name="about_course_code_label">Mã học phần</string>
+    <string name="about_course_code_value">TEE0419</string>
+    <string name="about_tech_label">Công nghệ</string>
+    <string name="about_tech_value">Java, Kotlin, Android SDK</string>
+    <string name="about_tool_label">Công cụ hỗ trợ</string>
+    <string name="about_tool_value">Google AI Studio</string>
+    <string name="about_github_label">GitHub Repository</string>
+    <string name="about_github_value">https://github.com/NhuY6081/MocTam_android</string>
+    <string name="about_idea_title">Ý tưởng &amp; mục đích</string>
+    <string name="about_idea_body">Mộc Tầm được xây dựng nhằm tạo ra một không gian đọc truyện offline đơn giản, nhẹ nhàng và dễ chịu trên Android. Ứng dụng không cần Internet, không chèn quảng cáo, giúp người đọc tập trung trọn vẹn vào từng trang chữ với tùy chỉnh nền sáng, tối và giấy cổ.</string>
+</resources>
