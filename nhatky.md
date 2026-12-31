@@ -85,6 +85,38 @@ tùy chỉnh giao diện đọc
 
 <img width="1920" height="1080" alt="Ảnh chụp màn hình 2026-12-31 065833" src="https://github.com/user-attachments/assets/ded34abc-ff33-4780-809f-bc4a6f42886c" />
 
+chế độ nền sáng , tối, giấy cổ
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/df83d961-470d-445c-9d71-7193d358bd96" />
+
+chỉnh cỡ chữ
+
+nhỏ
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/00f4b9ac-288e-4894-b040-7a1a89b6e0bf" />
+
+lớn
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/99025a63-4687-49e4-8850-8c08ed131d44" />
+
+khoảng cách dòng
+
+nhỏ -> vừa -> thoáng
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/bb92f09e-fde7-45c2-8c06-2778fb90fd41" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8709e8b1-a4b4-486b-8607-0613304800b8" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b1ee7c37-f498-4192-8216-6b77259e7186" />
+
+các kiểu chữ
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c73e675e-4cd8-4bbe-bc83-1b0997f0dcbf" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4bcafb9c-5b2d-4f39-9430-0cc567133af3" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/94edd7af-1772-4252-9dc4-41d68489c455" />
+
 kiểm tra chức năng yêu thích -> ok
 
 <img width="1920" height="1080" alt="Ảnh chụp màn hình 2026-12-31 065846" src="https://github.com/user-attachments/assets/af2b4c36-8398-4030-bdeb-8264f02665e0" />
