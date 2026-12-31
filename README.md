@@ -113,38 +113,21 @@ MocTam-Android/
 
 ## 8. Hướng dẫn build APK
 
-### Cách 1: Build bằng giao diện Android Studio
-1. Chọn **Build → Build Bundle(s) / APK(s) → Build APK(s)**.
+ Build bằng giao diện Android Studio
+1. Chọn Build → Generate App Bundles or APKs → Generate APKs
 2. Khi build thành công, nhấn **locate** ở góc dưới màn hình để lấy tệp `app/build/outputs/apk/debug/app-debug.apk`.
 
-### Cách 2: Build bằng dòng lệnh Terminal
-```bash
-# Nếu chưa có gradle-wrapper.jar, chạy lệnh sau một lần (cần cài Gradle trên máy):
-gradle wrapper --gradle-version 8.9
 
-# Build Debug APK:
-./gradlew assembleDebug
-```
-Trên Windows sử dụng `gradlew.bat assembleDebug`.
-
-## 9. Hướng dẫn chạy trên thiết bị thật hoặc máy ảo
-
-- **Máy ảo (Emulator):** Mở **Device Manager**, tạo một máy ảo Android API 23–35, sau đó nhấn nút **Run** (tam giác xanh) trên thanh công cụ Android Studio.
-- **Thiết bị thật:**
-  1. Bật **Tùy chọn nhà phát triển** và **Gỡ lỗi USB (USB Debugging)** trên điện thoại Android.
-  2. Kết nối điện thoại với máy tính bằng cáp USB và nhấn **Cho phép gỡ lỗi**.
-  3. Chọn tên thiết bị trên thanh công cụ Android Studio và nhấn **Run**.
-
-## 10. Thông tin tác giả
+## 9. Thông tin tác giả
 
 - **Tác giả:** Nguyễn Thị Như Ý
 - **Mã sinh viên:** K235480106081
 - **Lớp:** 59KMT (K59KMT)
 - **Học phần:** Phát triển ứng dụng trên thiết bị di động
 - **Mã học phần:** TEE0419
-- **Công cụ hỗ trợ:** Google AI Studio
+- **Công cụ hỗ trợ:** Google AI Studio, chat GPT, LDPlay, AI Studio
 
-## 11. Hướng phát triển trong tương lai
+## 10. Hướng phát triển trong tương lai
 
 - Hỗ trợ đánh dấu (bookmark) nhiều vị trí trích dẫn yêu thích trong cùng một chương.
 - Hỗ trợ nhập thêm định dạng sách điện tử `.epub`.
